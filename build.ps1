@@ -38,9 +38,9 @@
 # pnpm run html $folder
 # pnpm run pdf $folder
 
-# $folder = "src\T20_integration"
-# pnpm run html $folder
-# pnpm run pdf $folder
+$folder = "src\T20_integration"
+pnpm run html $folder
+pnpm run pdf $folder
 
 # $folder = "src\T21_context"
 # pnpm run html $folder
@@ -78,6 +78,6 @@
 # pnpm run html $folder
 # pnpm run pdf $folder
 
-$folder = "src\T99_project"
-pnpm run html $folder
-pnpm run pdf $folder
+# $folder = "src\T99_project"
+# pnpm run html $folder
+# pnpm run pdf $folder
