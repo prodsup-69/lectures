@@ -38,9 +38,9 @@
 # pnpm run html $folder
 # pnpm run pdf $folder
 
-$folder = "src\T20_integration"
-pnpm run html $folder
-pnpm run pdf $folder
+# $folder = "src\T20_integration"
+# pnpm run html $folder
+# pnpm run pdf $folder
 
 # $folder = "src\T21_context"
 # pnpm run html $folder
@@ -62,9 +62,9 @@ pnpm run pdf $folder
 # pnpm run html $folder
 # pnpm run pdf $folder
 
-# $folder = "src\T31_self_hosting"
-# pnpm run html $folder
-# pnpm run pdf $folder
+$folder = "src\T31_self_hosting"
+pnpm run html $folder
+pnpm run pdf $folder
 
 # $folder = "src\T32_local_tunnel"
 # pnpm run html $folder
