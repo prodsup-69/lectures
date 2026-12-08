@@ -18,9 +18,9 @@
 # pnpm run html $folder
 # pnpm run pdf $folder
 
-# $folder = "src\T06_telegram"
-# pnpm run html $folder
-# pnpm run pdf $folder
+$folder = "src\T06_telegram"
+pnpm run html $folder
+pnpm run pdf $folder
 
 # $folder = "src\T07_database"
 # pnpm run html $folder
@@ -62,9 +62,9 @@
 # pnpm run html $folder
 # pnpm run pdf $folder
 
-$folder = "src\T31_self_hosting"
-pnpm run html $folder
-pnpm run pdf $folder
+# $folder = "src\T31_self_hosting"
+# pnpm run html $folder
+# pnpm run pdf $folder
 
 # $folder = "src\T32_local_tunnel"
 # pnpm run html $folder
