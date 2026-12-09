@@ -18,9 +18,9 @@
 # pnpm run html $folder
 # pnpm run pdf $folder
 
-$folder = "src\T06_telegram"
-pnpm run html $folder
-pnpm run pdf $folder
+# $folder = "src\T06_telegram"
+# pnpm run html $folder
+# pnpm run pdf $folder
 
 # $folder = "src\T07_database"
 # pnpm run html $folder
@@ -78,6 +78,6 @@ pnpm run pdf $folder
 # pnpm run html $folder
 # pnpm run pdf $folder
 
-# $folder = "src\T99_project"
-# pnpm run html $folder
-# pnpm run pdf $folder
+$folder = "src\T99_project"
+pnpm run html $folder
+pnpm run pdf $folder
