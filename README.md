@@ -7,6 +7,8 @@
 
 ## Lecture VDO Playlist
 
+- [Sec 002/802](https://youtube.com/playlist?list=PLLQDnd6dF9FA&si=VvMyAh2OBzqXuF-O)
+- [Sec 005/805](https://youtube.com/playlist?list=PLFCROGQAWsPk&si=GFMMBDv2SAaAkyPK)
 - [Sec 003/803](https://www.youtube.com/playlist?list=PLQNrPHcGHUlQ)
 - [Sec 006/806](https://www.youtube.com/playlist?list=PLF53gS7QxtTc)
 - [Additional Contents](https://youtube.com/playlist?list=PLWfZaRc5utuY&si=eLY6L1P2Vv7e7B9s)
